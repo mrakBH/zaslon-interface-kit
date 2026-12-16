@@ -1,10 +1,22 @@
+![zaslon-interface-kit](cover.jpg)
+
 # ZASLON · Interface Motion
 
-**Less noise. Clearer hierarchy. Deliberate motion.**
+Check exported components at 320, 390 and 1440 px in a browser with external requests blocked.
 
 [Русский](README.md) · [ZASLON](https://zelon.org/) · [Skill](skills/zaslon-interface-motion/SKILL.md)
 
 Kalter's agent toolkit for original product-page composition, scoped React animation and accessible interaction behavior. Developed while redesigning ZASLON, with Slidshift and Designbookmark Motion as visual references.
+
+## Version 1.2.0
+
+Use Python Playwright with Chrome to check a local example offline at three widths. Test the actual interaction separately.
+
+    python3 skills/zaslon-interface-motion/scripts/check-demo.py demo.html --channel chrome
+
+## Version 1.1.0
+
+The [component guide](skills/zaslon-interface-motion/references/components.md) covers interactions, prompts and delivery checks. The React hook now targets wrappers marked with `data-motion-enter`. When upgrading, add the attribute or pass a selector such as `.reveal` as the fourth argument. Unmarked headings and cards now remain still by default.
 
 ## Install
 

@@ -1,1 +1,12 @@
-{"name":"zaslon-interface-kit","version":"1.0.0","description":"Original ZASLON interface composition and motion skill with optional UI SDK guidance.","author":{"name":"ZASLON / Кальтер","url":"https://zelon.org"},"homepage":"https://zelon.org/library/zaslon-interface-kit/","repository":"https://github.com/mrakBH/zaslon-interface-kit","license":"MIT"}
+{
+  "name": "zaslon-interface-kit",
+  "version": "1.2.0",
+  "description": "Original interfaces, reusable components, gallery design, accessibility and optional scoped React animation.",
+  "author": {
+    "name": "ZASLON / Кальтер",
+    "url": "https://zelon.org"
+  },
+  "homepage": "https://zelon.org/library/zaslon-interface-kit/",
+  "repository": "https://github.com/mrakBH/zaslon-interface-kit",
+  "license": "MIT"
+}
